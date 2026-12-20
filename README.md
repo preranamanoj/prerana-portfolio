@@ -2,10 +2,10 @@
 
 hi, i'm prerana.
 
-My projects are pieces, my internships are moves on a
+my projects are pieces, my internships are moves on a
 scoresheet, and the board tells the story of how I got here.
 
-**Welcome to the opening.**
+**welcome to the opening.**
 
 ## what's inside
 
@@ -18,8 +18,6 @@ scoresheet, and the board tells the story of how I got here.
 
 ## the next move
 
-- Expanding my project collection
-- Adding more of my research and technical experiences
-- Refining the interactive portfolio experience
+- new, exciting updates on things i've been working on 
 
-The game is still in progress.
+game's still in progress.
