@@ -1,4 +1,4 @@
-# prerana-portfolio ♟
+# prerana's-portfolio ♟
 
 hi, i'm prerana.
 
